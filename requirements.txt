@@ -1,0 +1,7 @@
+torch>=1.12
+torchvision
+numpy
+matplotlib
+seaborn
+scikit-learn
+dvc
