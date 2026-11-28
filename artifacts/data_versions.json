@@ -6,5 +6,13 @@
     "n_train": 50000,
     "rho_train": 0.9895,
     "rho_effective": 0.9895
+  },
+  {
+    "version": "v1.1",
+    "date": "2026-11-28",
+    "changes": "v1.0 + 5,000 unbiased recolored/rotated copies of training images (10%)",
+    "n_train": 55000,
+    "rho_train": 0.9449,
+    "rho_effective": 0.9449
   }
 ]
