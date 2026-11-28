@@ -18,11 +18,11 @@ STREAM_SEED = 100
 RED, GREEN = 0, 1
 
 N_TRAIN, N_VAL = 50_000, 10_000
-RHO_TRAIN = 0.9
-TEST_SETS = {"test_id": 0.9, "test_ood1": 0.5, "test_ood2": 0.1}
+RHO_TRAIN = 0.99  # color-label correlation of train / val / ID test
+TEST_SETS = {"test_id": RHO_TRAIN, "test_ood1": 0.5, "test_ood2": 0.1}
 
 DRIFT_SCHEDULE = [
-    (5000, 0.9, "month_1"),
+    (5000, RHO_TRAIN, "month_1"),
     (5000, 0.8, "month_2"),
     (5000, 0.6, "month_3"),
     (5000, 0.4, "month_4"),
