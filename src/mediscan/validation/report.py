@@ -86,7 +86,7 @@ def render_markdown(name, results, rows, decision, comments, validator, today):
         lines.append(f"| {r['label']} | {r['threshold']} | {r['result']} "
                      f"| {'PASS' if r['passed'] else 'FAIL'} |")
     lines += ["", f"### Decision: {decision}", "", "### Comments", "", comments, "",
-              "## Supporting Evidence", "", "### Fairness audit (ID test set, rho = 0.9)", "",
+              "## Supporting Evidence", "", "### Fairness audit (rho = 0.5 test set)", "",
               "| Group | Samples | Accuracy |", "|---|---|---|"]
     for g in results["fairness_audit"]:
         lines.append(f"| {g['group']} | {g['n']} | {100 * g['accuracy']:.1f}% |")
