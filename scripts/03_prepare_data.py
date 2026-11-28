@@ -15,7 +15,7 @@ from mediscan.utils.factflow import FactFlow
 
 SPLITS = ["train", "val", "test_id", "test_ood1", "test_ood2"]
 CHANGES = {
-    "v1.0": "Original Colored MNIST (rho=0.9), integrity-checked and normalized",
+    "v1.0": f"Original Colored MNIST (rho={C.RHO_TRAIN}), integrity-checked and normalized",
     "v1.1": "v1.0 + 5,000 unbiased recolored/rotated copies of training images (10%)",
     "v1.2": "v1.1 + bias-aware sample weights (equal weight per color x digit cell)",
 }
