@@ -1,0 +1,96 @@
+{
+  "config": {
+    "name": "debiased",
+    "data_version": "v1.2",
+    "epochs": 10,
+    "batch_size": 128,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "weighted_sampling": true,
+    "color_jitter_p": 0.5,
+    "group_dro": true,
+    "dro_eta": 0.01,
+    "grayscale": false,
+    "select_by": "worst_group",
+    "seed": 42
+  },
+  "methods": {
+    "pre_processing": [
+      "unbiased_augmentation",
+      "bias_aware_sampling",
+      "color_jittering(p=0.5)"
+    ],
+    "in_processing": [
+      "group_dro"
+    ]
+  },
+  "best_epoch": 7,
+  "train_seconds": 451.8,
+  "test_acc": {
+    "test_id": 0.9923999905586243,
+    "test_ood1": 0.9914000034332275,
+    "test_ood2": 0.9908000230789185
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.20021807758836618,
+      "val_acc": 0.979200005531311,
+      "val_worst_group_acc": 0.9551422595977783
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.06397234357563487,
+      "val_acc": 0.9825999736785889,
+      "val_worst_group_acc": 0.9537634253501892
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.046196386472610776,
+      "val_acc": 0.9868000149726868,
+      "val_worst_group_acc": 0.9748358726501465
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.03418180840399273,
+      "val_acc": 0.988099992275238,
+      "val_worst_group_acc": 0.9651162624359131
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.03191779795295987,
+      "val_acc": 0.988099992275238,
+      "val_worst_group_acc": 0.9639953374862671
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.02929570012897392,
+      "val_acc": 0.9894999861717224,
+      "val_worst_group_acc": 0.9670329689979553
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.025180788819530505,
+      "val_acc": 0.9911999702453613,
+      "val_worst_group_acc": 0.9767441749572754
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.020393273440590737,
+      "val_acc": 0.989300012588501,
+      "val_worst_group_acc": 0.9651162624359131
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.019558093845974525,
+      "val_acc": 0.9909999966621399,
+      "val_worst_group_acc": 0.9767441749572754
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.022873917342861573,
+      "val_acc": 0.9894999861717224,
+      "val_worst_group_acc": 0.9767441749572754
+    }
+  ]
+}

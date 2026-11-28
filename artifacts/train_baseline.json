@@ -1,0 +1,90 @@
+{
+  "config": {
+    "name": "baseline",
+    "data_version": "v1.0",
+    "epochs": 10,
+    "batch_size": 128,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "weighted_sampling": false,
+    "color_jitter_p": 0.0,
+    "group_dro": false,
+    "dro_eta": 0.01,
+    "grayscale": false,
+    "select_by": "avg",
+    "seed": 42
+  },
+  "methods": {
+    "pre_processing": [],
+    "in_processing": []
+  },
+  "best_epoch": 7,
+  "train_seconds": 379.6,
+  "test_acc": {
+    "test_id": 0.9932000041007996,
+    "test_ood1": 0.9868999719619751,
+    "test_ood2": 0.979200005531311
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.1924132257867127,
+      "val_acc": 0.9818000197410583,
+      "val_worst_group_acc": 0.8372092843055725
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.055235275826775114,
+      "val_acc": 0.9855999946594238,
+      "val_worst_group_acc": 0.7692307829856873
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.04015661229331715,
+      "val_acc": 0.9837999939918518,
+      "val_worst_group_acc": 0.8131868243217468
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.029751517710228187,
+      "val_acc": 0.9878000020980835,
+      "val_worst_group_acc": 0.8849557638168335
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.026329860381650715,
+      "val_acc": 0.9886000156402588,
+      "val_worst_group_acc": 0.9120879173278809
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.02302451794101403,
+      "val_acc": 0.9890000224113464,
+      "val_worst_group_acc": 0.930232584476471
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.017230842971557882,
+      "val_acc": 0.991100013256073,
+      "val_worst_group_acc": 0.8979591727256775
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.018265926998216084,
+      "val_acc": 0.9896000027656555,
+      "val_worst_group_acc": 0.930232584476471
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.016417243220404578,
+      "val_acc": 0.9901999831199646,
+      "val_worst_group_acc": 0.9069767594337463
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.014249280456435651,
+      "val_acc": 0.989799976348877,
+      "val_worst_group_acc": 0.9417475461959839
+    }
+  ]
+}
