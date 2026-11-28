@@ -559,5 +559,65 @@
         "test_ood2": 0.9908000230789185
       }
     }
+  },
+  {
+    "timestamp": "2026-11-28T10:05:55",
+    "stage": "modeling",
+    "type": "mitigation_applied",
+    "content": {
+      "model": "baseline",
+      "pre_processing": [],
+      "in_processing": []
+    }
+  },
+  {
+    "timestamp": "2026-11-28T10:05:55",
+    "stage": "modeling",
+    "type": "model_trained",
+    "content": {
+      "model": "baseline",
+      "data_version": "v1.0",
+      "best_epoch": 7,
+      "train_seconds": 378.8,
+      "select_by": "avg",
+      "test_acc": {
+        "test_id": 0.9932000041007996,
+        "test_ood1": 0.9868999719619751,
+        "test_ood2": 0.979200005531311
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-28T10:13:32",
+    "stage": "modeling",
+    "type": "mitigation_applied",
+    "content": {
+      "model": "debiased",
+      "pre_processing": [
+        "unbiased_augmentation",
+        "bias_aware_sampling",
+        "color_jittering(p=0.5)"
+      ],
+      "in_processing": [
+        "group_dro"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-11-28T10:13:32",
+    "stage": "modeling",
+    "type": "model_trained",
+    "content": {
+      "model": "debiased",
+      "data_version": "v1.2",
+      "best_epoch": 7,
+      "train_seconds": 448.1,
+      "select_by": "worst_group",
+      "test_acc": {
+        "test_id": 0.9923999905586243,
+        "test_ood1": 0.9914000034332275,
+        "test_ood2": 0.9908000230789185
+      }
+    }
   }
 ]

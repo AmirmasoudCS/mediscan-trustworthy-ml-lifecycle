@@ -19,7 +19,7 @@
     "in_processing": []
   },
   "best_epoch": 7,
-  "train_seconds": 379.6,
+  "train_seconds": 378.8,
   "test_acc": {
     "test_id": 0.9932000041007996,
     "test_ood1": 0.9868999719619751,
