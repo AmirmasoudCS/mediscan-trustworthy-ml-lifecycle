@@ -170,5 +170,113 @@
       "rho_after": 0.9002,
       "rho_effective": 0.9002
     }
+  },
+  {
+    "timestamp": "2026-11-28T09:27:16",
+    "stage": "data_preparation",
+    "type": "leakage_check",
+    "content": {
+      "exact_duplicates_with_train": {
+        "val": 0,
+        "test_id": 0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-28T09:27:17",
+    "stage": "data_preparation",
+    "type": "pipeline_step",
+    "content": {
+      "step": "integrity_check",
+      "split": "train",
+      "n": 50000,
+      "shape": [
+        50000,
+        3,
+        28,
+        28
+      ],
+      "rho": 0.9002
+    }
+  },
+  {
+    "timestamp": "2026-11-28T09:27:17",
+    "stage": "data_preparation",
+    "type": "pipeline_step",
+    "content": {
+      "step": "normalization",
+      "split": "train",
+      "n": 50000,
+      "shape": [
+        50000,
+        3,
+        28,
+        28
+      ],
+      "rho": 0.9002
+    }
+  },
+  {
+    "timestamp": "2026-11-28T09:27:18",
+    "stage": "data_preparation",
+    "type": "pipeline_step",
+    "content": {
+      "step": "unbiased_augmentation",
+      "split": "train",
+      "n": 55000,
+      "shape": [
+        55000,
+        3,
+        28,
+        28
+      ],
+      "rho": 0.8637
+    }
+  },
+  {
+    "timestamp": "2026-11-28T09:27:18",
+    "stage": "data_preparation",
+    "type": "pipeline_step",
+    "content": {
+      "step": "group_annotation",
+      "split": "train",
+      "n": 55000,
+      "shape": [
+        55000,
+        3,
+        28,
+        28
+      ],
+      "rho": 0.8637
+    }
+  },
+  {
+    "timestamp": "2026-11-28T09:27:18",
+    "stage": "data_preparation",
+    "type": "pipeline_step",
+    "content": {
+      "step": "aux_features",
+      "split": "train",
+      "n": 55000,
+      "shape": [
+        55000,
+        3,
+        28,
+        28
+      ],
+      "rho": 0.8637
+    }
+  },
+  {
+    "timestamp": "2026-11-28T09:27:20",
+    "stage": "data_preparation",
+    "type": "version_created",
+    "content": {
+      "version": "v1.1",
+      "changes": "v1.0 + 5,000 unbiased recolored/rotated copies of training images (10%)",
+      "n_train": 55000,
+      "rho_after": 0.8637,
+      "rho_effective": 0.8637
+    }
   }
 ]
