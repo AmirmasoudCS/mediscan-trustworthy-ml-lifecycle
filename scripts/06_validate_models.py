@@ -22,7 +22,7 @@ from mediscan.utils.factflow import FactFlow
 from mediscan.validation import checks, plots, report
 
 VALIDATOR_SEED = 2024
-STRESS_RHOS = [0.9, 0.7, 0.5, 0.3, 0.1]
+STRESS_RHOS = sorted({C.RHO_TRAIN, 0.9, 0.7, 0.5, 0.3, 0.1}, reverse=True)
 NOISE_SIGMAS = [0.0, 0.1, 0.2, 0.3, 0.5]
 ROBUSTNESS_SIGMA = 0.2
 FAITHFULNESS_SAMPLES = 200
@@ -41,10 +41,13 @@ def validate_model(name, sets, temperature, device):
     model, _, _ = load_model(name, device)
     logits = {rho: predict_logits(model, ds.images, device) for rho, ds in sets.items()}
 
-    id_set, ood1_set, ood2_set = sets[0.9], sets[0.5], sets[0.1]
-    id_probs_raw = F.softmax(logits[0.9], 1)
-    id_probs_cal = F.softmax(logits[0.9] / temperature, 1)
-    audit, gap = checks.fairness_audit(logits[0.9].argmax(1), id_set.labels, id_set.colors)
+    id_set, ood1_set, ood2_set = sets[C.RHO_TRAIN], sets[0.5], sets[0.1]
+    id_probs_raw = F.softmax(logits[C.RHO_TRAIN], 1)
+    id_probs_cal = F.softmax(logits[C.RHO_TRAIN] / temperature, 1)
+    # Fairness is audited on the balanced rho = 0.5 set: at a high train rho the
+    # minority cells of the ID set are too small for a stable group accuracy.
+    audit, gap = checks.fairness_audit(
+        logits[0.5].argmax(1), ood1_set.labels, ood1_set.colors)
 
     gen = make_generator(VALIDATOR_SEED)
     noise_sweep = {}
@@ -56,7 +59,7 @@ def validate_model(name, sets, temperature, device):
     pick = torch.randperm(len(ood1_set), generator=make_generator(VALIDATOR_SEED))
     pick = pick[:FAITHFULNESS_SAMPLES]
     return {
-        "id_acc": accuracy(logits[0.9], id_set.labels),
+        "id_acc": accuracy(logits[C.RHO_TRAIN], id_set.labels),
         "ood1_acc": accuracy(logits[0.5], ood1_set.labels),
         "ood2_acc": accuracy(logits[0.1], ood2_set.labels),
         "fairness_gap": gap,
