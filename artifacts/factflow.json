@@ -278,5 +278,130 @@
       "rho_after": 0.8637,
       "rho_effective": 0.8637
     }
+  },
+  {
+    "timestamp": "2026-11-28T09:28:13",
+    "stage": "data_preparation",
+    "type": "leakage_check",
+    "content": {
+      "exact_duplicates_with_train": {
+        "val": 0,
+        "test_id": 0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-28T09:28:13",
+    "stage": "data_preparation",
+    "type": "pipeline_step",
+    "content": {
+      "step": "integrity_check",
+      "split": "train",
+      "n": 50000,
+      "shape": [
+        50000,
+        3,
+        28,
+        28
+      ],
+      "rho": 0.9002
+    }
+  },
+  {
+    "timestamp": "2026-11-28T09:28:13",
+    "stage": "data_preparation",
+    "type": "pipeline_step",
+    "content": {
+      "step": "normalization",
+      "split": "train",
+      "n": 50000,
+      "shape": [
+        50000,
+        3,
+        28,
+        28
+      ],
+      "rho": 0.9002
+    }
+  },
+  {
+    "timestamp": "2026-11-28T09:28:13",
+    "stage": "data_preparation",
+    "type": "pipeline_step",
+    "content": {
+      "step": "unbiased_augmentation",
+      "split": "train",
+      "n": 55000,
+      "shape": [
+        55000,
+        3,
+        28,
+        28
+      ],
+      "rho": 0.8637
+    }
+  },
+  {
+    "timestamp": "2026-11-28T09:28:13",
+    "stage": "data_preparation",
+    "type": "pipeline_step",
+    "content": {
+      "step": "group_annotation",
+      "split": "train",
+      "n": 55000,
+      "shape": [
+        55000,
+        3,
+        28,
+        28
+      ],
+      "rho": 0.8637
+    }
+  },
+  {
+    "timestamp": "2026-11-28T09:28:13",
+    "stage": "data_preparation",
+    "type": "pipeline_step",
+    "content": {
+      "step": "bias_aware_weights",
+      "split": "train",
+      "n": 55000,
+      "shape": [
+        55000,
+        3,
+        28,
+        28
+      ],
+      "rho": 0.8637
+    }
+  },
+  {
+    "timestamp": "2026-11-28T09:28:13",
+    "stage": "data_preparation",
+    "type": "pipeline_step",
+    "content": {
+      "step": "aux_features",
+      "split": "train",
+      "n": 55000,
+      "shape": [
+        55000,
+        3,
+        28,
+        28
+      ],
+      "rho": 0.8637
+    }
+  },
+  {
+    "timestamp": "2026-11-28T09:28:14",
+    "stage": "data_preparation",
+    "type": "version_created",
+    "content": {
+      "version": "v1.2",
+      "changes": "v1.1 + bias-aware sample weights (equal weight per color x digit cell)",
+      "n_train": 55000,
+      "rho_after": 0.8637,
+      "rho_effective": 0.5
+    }
   }
 ]

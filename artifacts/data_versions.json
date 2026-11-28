@@ -14,5 +14,13 @@
     "n_train": 55000,
     "rho_train": 0.8637,
     "rho_effective": 0.8637
+  },
+  {
+    "version": "v1.2",
+    "date": "2026-11-28",
+    "changes": "v1.1 + bias-aware sample weights (equal weight per color x digit cell)",
+    "n_train": 55000,
+    "rho_train": 0.8637,
+    "rho_effective": 0.5
   }
 ]
