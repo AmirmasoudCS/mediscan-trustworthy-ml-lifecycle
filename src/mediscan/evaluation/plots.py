@@ -7,6 +7,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 
+from mediscan import config as C
 from mediscan.eda.plots import save_figure
 
 
@@ -14,7 +15,7 @@ def plot_model_comparison(rows):
     """Grouped bars of ID / OOD-1 / OOD-2 accuracy for every model."""
     x = np.arange(len(rows))
     width = 0.27
-    keys = [("acc_test_id", "ID (rho=0.9)"), ("acc_test_ood1", "OOD-1 (rho=0.5)"),
+    keys = [("acc_test_id", f"ID (rho={C.RHO_TRAIN})"), ("acc_test_ood1", "OOD-1 (rho=0.5)"),
             ("acc_test_ood2", "OOD-2 (rho=0.1)")]
     fig, ax = plt.subplots(figsize=(max(7, 1.7 * len(rows)), 4.5))
     for i, (key, label) in enumerate(keys):
