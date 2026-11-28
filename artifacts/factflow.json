@@ -11,21 +11,6 @@
     }
   },
   {
-    "timestamp": "2026-11-27T20:45:06",
-    "stage": "data_preparation",
-    "type": "datasets_built",
-    "content": {
-      "sizes": {
-        "train": 50000,
-        "val": 10000,
-        "test_id": 10000,
-        "test_ood1": 10000,
-        "test_ood2": 10000
-      },
-      "note": "Tests and stream drawn from the 10k MNIST test pool (see README)."
-    }
-  },
-  {
     "timestamp": "2026-11-28T09:03:11",
     "stage": "data_understanding",
     "type": "bias_detected",
@@ -93,6 +78,97 @@
         "09_rho_across_sets.png",
         "10_drift_stream.png"
       ]
+    }
+  },
+  {
+    "timestamp": "2026-11-28T09:26:27",
+    "stage": "data_preparation",
+    "type": "leakage_check",
+    "content": {
+      "exact_duplicates_with_train": {
+        "val": 0,
+        "test_id": 0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-28T09:26:27",
+    "stage": "data_preparation",
+    "type": "pipeline_step",
+    "content": {
+      "step": "integrity_check",
+      "split": "train",
+      "n": 50000,
+      "shape": [
+        50000,
+        3,
+        28,
+        28
+      ],
+      "rho": 0.9002
+    }
+  },
+  {
+    "timestamp": "2026-11-28T09:26:28",
+    "stage": "data_preparation",
+    "type": "pipeline_step",
+    "content": {
+      "step": "normalization",
+      "split": "train",
+      "n": 50000,
+      "shape": [
+        50000,
+        3,
+        28,
+        28
+      ],
+      "rho": 0.9002
+    }
+  },
+  {
+    "timestamp": "2026-11-28T09:26:28",
+    "stage": "data_preparation",
+    "type": "pipeline_step",
+    "content": {
+      "step": "group_annotation",
+      "split": "train",
+      "n": 50000,
+      "shape": [
+        50000,
+        3,
+        28,
+        28
+      ],
+      "rho": 0.9002
+    }
+  },
+  {
+    "timestamp": "2026-11-28T09:26:28",
+    "stage": "data_preparation",
+    "type": "pipeline_step",
+    "content": {
+      "step": "aux_features",
+      "split": "train",
+      "n": 50000,
+      "shape": [
+        50000,
+        3,
+        28,
+        28
+      ],
+      "rho": 0.9002
+    }
+  },
+  {
+    "timestamp": "2026-11-28T09:26:30",
+    "stage": "data_preparation",
+    "type": "version_created",
+    "content": {
+      "version": "v1.0",
+      "changes": "Original Colored MNIST (rho=0.9), integrity-checked and normalized",
+      "n_train": 50000,
+      "rho_after": 0.9002,
+      "rho_effective": 0.9002
     }
   }
 ]
