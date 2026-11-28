@@ -9,7 +9,7 @@ from mediscan.utils.factflow import FactFlow
 
 
 def main():
-    """Generate the 10 EDA figures and log the detected biases."""
+    """Generate the EDA figures and log the detected biases."""
     flow = FactFlow(C.FACTFLOW_PATH)
     names = ["train", "val", "test_id", "test_ood1", "test_ood2"]
     splits = {n: load_split(n) for n in names}
@@ -27,6 +27,9 @@ def main():
         plots.plot_off_diagonal(train),
         plots.plot_rho_across_sets(splits),
         plots.plot_drift_stream(stream),
+        plots.plot_shortcut_strength(train),
+        plots.plot_class_balance_across_splits(
+            {n: splits[n] for n in ("train", "val", "test_id")}),
     ]
     for path in figures:
         print("saved", path.name)
@@ -35,11 +38,18 @@ def main():
     class_counts = torch.bincount(train.labels, minlength=10)
     imbalance = class_counts.min().item() / class_counts.max().item()
     rho_stream = [round(plots.measured_rho(m["data"]), 3) for m in stream]
+    p_red = [round((train.colors[train.labels == d] == 0).float().mean().item(), 3)
+             for d in range(10)]
+    area, _ = plots.digit_stats(train)
+    colors = train.colors.numpy()
+    mean_area = {name: round(float(area[colors == c].mean()), 1)
+                 for c, name in enumerate(plots.COLOR_NAMES)}
 
     flow.log_fact("data_understanding", "bias_detected", {
         "bias_type": "social",
         "description": "Ink color is strongly correlated with digit group (patient type)",
         "measured_rho_train": round(rho_train, 3),
+        "p_red_given_digit": p_red,
         "severity": "high",
     })
     flow.log_fact("data_understanding", "bias_detected", {
@@ -60,6 +70,12 @@ def main():
                         "so the task does not identify which one a model should use"),
         "color_only_accuracy_train": round(rho_train, 3),
         "severity": "high",
+    })
+    flow.log_fact("data_understanding", "observation", {
+        "description": ("Mean digit size differs between ink colors; check the per-digit "
+                        "boxplot in figure 06 (likely class composition, e.g. the thin "
+                        "digit 1 is mostly red)"),
+        "mean_active_pixels": mean_area,
     })
     flow.log_fact("data_understanding", "eda_completed", {
         "figures": [p.name for p in figures],
