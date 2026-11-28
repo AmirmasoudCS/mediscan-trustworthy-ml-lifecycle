@@ -6,7 +6,7 @@ data version is one Git commit plus a tag.
 
 | Version | Content |
 |---------|---------|
-| v1.0 | Original Colored MNIST (rho = 0.9), integrity-checked and normalized |
+| v1.0 | Original Colored MNIST (rho = 0.99), integrity-checked and normalized |
 | v1.1 | v1.0 + 5,000 unbiased recolored/rotated copies of training images (10%) |
 | v1.2 | v1.1 + bias-aware sample weights |
 

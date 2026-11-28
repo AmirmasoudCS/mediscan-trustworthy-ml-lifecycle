@@ -23,10 +23,10 @@
 
 | Set | rho |
 |-----|-----|
-| Train / Val / Test-ID | 0.9 |
+| Train / Val / Test-ID | 0.99 |
 | Test OOD-1 | 0.5 |
 | Test OOD-2 | 0.1 |
-| Stream, months 1-6 | 0.9, 0.8, 0.6, 0.4, 0.2, 0.1 |
+| Stream, months 1-6 | 0.99, 0.8, 0.6, 0.4, 0.2, 0.1 |
 
 ## Pre-processing
 - Pixel values scaled to [0, 1].
@@ -34,7 +34,7 @@
   test split (see limitation below).
 
 ## Known Biases and Limitations
-- Social: color correlates with digit group (rho = 0.9 in training).
+- Social: color correlates with digit group (rho = 0.99 in training).
 - Under-specification: color and shape are both predictive in training.
 - Temporal: rho drifts in the deployment stream.
 - Test sets and stream share the same 10k base images, recolored differently, so

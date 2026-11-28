@@ -19,7 +19,7 @@ red and digits 5-9 mostly green at a controlled correlation rho.
 ## 3. Success Criteria
 | Metric | Target |
 |--------|--------|
-| ID accuracy (rho = 0.9) | >= 95% |
+| ID accuracy (rho = 0.99) | >= 95% |
 | OOD-1 accuracy (rho = 0.5) | >= 85% |
 | OOD-2 accuracy (rho = 0.1, reversed) | >= 70% |
 | OOD-ID accuracy gap | <= 10% |
