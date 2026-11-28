@@ -5,8 +5,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 DATA_DIR = ROOT / "data"
 PROCESSED_DIR = DATA_DIR / "processed"
+PREPARED_DIR = DATA_DIR / "prepared"
 FIGURES_DIR = ROOT / "reports" / "figures"
 ARTIFACTS_DIR = ROOT / "artifacts"
+DOCS_DIR = ROOT / "docs"
 FACTFLOW_PATH = ARTIFACTS_DIR / "factflow.json"
 
 SEED = 42
@@ -28,5 +30,5 @@ DRIFT_SCHEDULE = [
     (5000, 0.1, "month_6"),
 ]
 
-for _d in (PROCESSED_DIR, FIGURES_DIR, ARTIFACTS_DIR):
+for _d in (PROCESSED_DIR, PREPARED_DIR, FIGURES_DIR, ARTIFACTS_DIR, DOCS_DIR):
     _d.mkdir(parents=True, exist_ok=True)
