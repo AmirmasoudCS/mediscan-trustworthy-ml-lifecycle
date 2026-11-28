@@ -859,5 +859,42 @@
         "test_ood2": 0.9894000291824341
       }
     }
+  },
+  {
+    "timestamp": "2026-11-28T20:54:41",
+    "stage": "modeling",
+    "type": "post_processing_applied",
+    "content": {
+      "method": "temperature_scaling",
+      "fit_on": "validation split with group-balancing weights",
+      "temperatures": {
+        "baseline": 1.3137,
+        "debiased": 1.3769
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-28T20:54:41",
+    "stage": "modeling",
+    "type": "model_comparison",
+    "content": {
+      "models": {
+        "baseline": {
+          "acc_test_id": 0.995,
+          "acc_test_ood1": 0.9388,
+          "acc_test_ood2": 0.892
+        },
+        "debiased": {
+          "acc_test_id": 0.9919,
+          "acc_test_ood1": 0.991,
+          "acc_test_ood2": 0.9894
+        }
+      },
+      "a_vs_b": {
+        "mean_ood_gain_points": 7.48,
+        "target_points": 15,
+        "passed": false
+      }
+    }
   }
 ]

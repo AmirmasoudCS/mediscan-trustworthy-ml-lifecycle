@@ -1,0 +1,41 @@
+{
+  "models": [
+    {
+      "name": "baseline",
+      "display": "A (Baseline)",
+      "train_seconds": 379.4,
+      "best_epoch": 7,
+      "temperature": 1.3137,
+      "acc_test_id": 0.9950000047683716,
+      "ece_test_id_raw": 0.0020492016337811947,
+      "ece_test_id_cal": 0.001805641921237111,
+      "acc_test_ood1": 0.9387999773025513,
+      "ece_test_ood1_raw": 0.026172839105129242,
+      "ece_test_ood1_cal": 0.01285657100379467,
+      "acc_test_ood2": 0.8920000195503235,
+      "ece_test_ood2_raw": 0.0467589795589447,
+      "ece_test_ood2_cal": 0.022321831434965134
+    },
+    {
+      "name": "debiased",
+      "display": "B (Debiased)",
+      "train_seconds": 428.1,
+      "best_epoch": 9,
+      "temperature": 1.3769,
+      "acc_test_id": 0.9919000267982483,
+      "ece_test_id_raw": 0.0033825025893747807,
+      "ece_test_id_cal": 0.0018687861738726497,
+      "acc_test_ood1": 0.9909999966621399,
+      "ece_test_ood1_raw": 0.0034798365086317062,
+      "ece_test_ood1_cal": 0.0022165533155202866,
+      "acc_test_ood2": 0.9894000291824341,
+      "ece_test_ood2_raw": 0.004460124298930168,
+      "ece_test_ood2_cal": 0.0032162051647901535
+    }
+  ],
+  "a_vs_b": {
+    "mean_ood_gain_points": 7.48,
+    "target_points": 15,
+    "passed": false
+  }
+}
