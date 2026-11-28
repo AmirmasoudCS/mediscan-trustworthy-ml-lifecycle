@@ -1,7 +1,7 @@
 ## Model Validation Decision
 
 **Model:** MediScanCNN-Baseline v1.0
-**Validator:** AmirmasoudCs
+**Validator:** [validator name]
 **Date:** 2026-11-28
 
 ### Results Summary
@@ -58,7 +58,7 @@ Key accuracy criteria are met, but these are not: Fairness Gap, Robustness (Gaus
 
 - Color-flip consistency (prediction unchanged when red and green are swapped): 88.1%
 - ECE before temperature scaling (ID): 0.002
-- Temperature used: 1.000
+- Temperature used: 1.314
 - Accuracy gap ID - OOD-1: 5.5 points
 
 Figures: `reports/figures/val_*.png`

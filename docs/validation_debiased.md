@@ -1,7 +1,7 @@
 ## Model Validation Decision
 
 **Model:** MediScanCNN-Debiased v1.0
-**Validator:** AmirmasoudCs
+**Validator:** [validator name]
 **Date:** 2026-11-28
 
 ### Results Summary
@@ -12,7 +12,7 @@
 | OOD-1 Accuracy | ≥ 85.0% | 99.1% | PASS |
 | OOD-2 Accuracy | ≥ 70.0% | 98.9% | PASS |
 | Fairness Gap | ≤ 5.0% | 0.5% | PASS |
-| ECE | ≤ 0.050 | 0.003 | PASS |
+| ECE | ≤ 0.050 | 0.002 | PASS |
 | Robustness (Gaussian noise) | ≥ 80.0% | 55.3% | FAIL |
 | Faithfulness | ≥ 0.60 | 0.54 | FAIL |
 
@@ -58,7 +58,7 @@ Key accuracy criteria are met, but these are not: Robustness (Gaussian noise), F
 
 - Color-flip consistency (prediction unchanged when red and green are swapped): 99.4%
 - ECE before temperature scaling (ID): 0.003
-- Temperature used: 1.000
+- Temperature used: 1.377
 - Accuracy gap ID - OOD-1: 0.1 points
 
 Figures: `reports/figures/val_*.png`

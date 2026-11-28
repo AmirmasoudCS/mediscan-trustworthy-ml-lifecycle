@@ -896,5 +896,39 @@
         "passed": false
       }
     }
+  },
+  {
+    "timestamp": "2026-11-28T21:06:09",
+    "stage": "evaluation",
+    "type": "validation_completed",
+    "content": {
+      "validator": "[validator name]",
+      "decisions": {
+        "baseline": "CONDITIONALLY APPROVED",
+        "debiased": "CONDITIONALLY APPROVED"
+      },
+      "metrics": {
+        "baseline": {
+          "id_acc": 0.9949,
+          "ood1_acc": 0.9398,
+          "ood2_acc": 0.8917,
+          "fairness_gap": 0.1235,
+          "ece": 0.0015,
+          "robustness": 0.5747,
+          "faithfulness": 0.5255,
+          "color_flip_consistency": 0.8805
+        },
+        "debiased": {
+          "id_acc": 0.9921,
+          "ood1_acc": 0.9909,
+          "ood2_acc": 0.9894,
+          "fairness_gap": 0.005,
+          "ece": 0.0022,
+          "robustness": 0.5526,
+          "faithfulness": 0.536,
+          "color_flip_consistency": 0.9945
+        }
+      }
+    }
   }
 ]
