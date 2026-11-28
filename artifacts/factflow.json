@@ -403,5 +403,101 @@
       "rho_after": 0.8637,
       "rho_effective": 0.5
     }
+  },
+  {
+    "timestamp": "2026-11-28T09:29:18",
+    "stage": "data_understanding",
+    "type": "bias_detected",
+    "content": {
+      "bias_type": "social",
+      "description": "Ink color is strongly correlated with digit group (patient type)",
+      "measured_rho_train": 0.9,
+      "p_red_given_digit": [
+        0.902,
+        0.906,
+        0.901,
+        0.901,
+        0.889,
+        0.095,
+        0.102,
+        0.1,
+        0.095,
+        0.104
+      ],
+      "severity": "high"
+    }
+  },
+  {
+    "timestamp": "2026-11-28T09:29:18",
+    "stage": "data_understanding",
+    "type": "bias_detected",
+    "content": {
+      "bias_type": "demographic",
+      "description": "Class balance check (min/max class count ratio)",
+      "min_max_ratio": 0.81,
+      "severity": "low"
+    }
+  },
+  {
+    "timestamp": "2026-11-28T09:29:18",
+    "stage": "data_understanding",
+    "type": "bias_detected",
+    "content": {
+      "bias_type": "temporal",
+      "description": "Color-label correlation drifts over the deployment stream",
+      "measured_rho_per_month": [
+        0.905,
+        0.789,
+        0.591,
+        0.393,
+        0.203,
+        0.103
+      ],
+      "severity": "high"
+    }
+  },
+  {
+    "timestamp": "2026-11-28T09:29:18",
+    "stage": "data_understanding",
+    "type": "bias_detected",
+    "content": {
+      "bias_type": "underspecification",
+      "description": "Color and shape both predict the label on training data, so the task does not identify which one a model should use",
+      "color_only_accuracy_train": 0.9,
+      "severity": "high"
+    }
+  },
+  {
+    "timestamp": "2026-11-28T09:29:18",
+    "stage": "data_understanding",
+    "type": "observation",
+    "content": {
+      "description": "Mean digit size differs between ink colors; check the per-digit boxplot in figure 06 (likely class composition, e.g. the thin digit 1 is mostly red)",
+      "mean_active_pixels": {
+        "red": 136.3,
+        "green": 136.9
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-28T09:29:18",
+    "stage": "data_understanding",
+    "type": "eda_completed",
+    "content": {
+      "figures": [
+        "01_class_distribution.png",
+        "02_color_distribution.png",
+        "03_color_shape_matrix.png",
+        "04_sample_images.png",
+        "05_brightness_distribution.png",
+        "06_digit_size_distribution.png",
+        "07_aspect_ratio_distribution.png",
+        "08_off_diagonal_analysis.png",
+        "09_rho_across_sets.png",
+        "10_drift_stream.png",
+        "11_shortcut_strength.png",
+        "12_class_balance_across_splits.png"
+      ]
+    }
   }
 ]
