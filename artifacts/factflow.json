@@ -295,5 +295,31 @@
         "test_ood2": 0.9908000230789185
       }
     }
+  },
+  {
+    "timestamp": "2026-11-28T19:08:55",
+    "stage": "data_understanding",
+    "type": "bias_detected",
+    "content": {
+      "bias_type": "social",
+      "description": "Ink color correlates with digit group (patient type)",
+      "rho_train": 0.99,
+      "severity": "high"
+    }
+  },
+  {
+    "timestamp": "2026-11-28T19:08:55",
+    "stage": "data_preparation",
+    "type": "datasets_built",
+    "content": {
+      "sizes": {
+        "train": 50000,
+        "val": 10000,
+        "test_id": 10000,
+        "test_ood1": 10000,
+        "test_ood2": 10000
+      },
+      "note": "Tests and stream drawn from the 10k MNIST test pool (see README)."
+    }
   }
 ]
