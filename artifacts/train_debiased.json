@@ -25,7 +25,7 @@
     ]
   },
   "best_epoch": 9,
-  "train_seconds": 414.3,
+  "train_seconds": 428.1,
   "test_acc": {
     "test_id": 0.9919000267982483,
     "test_ood1": 0.9909999966621399,
