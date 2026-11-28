@@ -1,0 +1,702 @@
+{
+  "deployed_model": "debiased",
+  "monitor_settings": {
+    "warning": 0.9,
+    "critical": 0.8,
+    "relative_warning": 0.03,
+    "relative_critical": 0.08
+  },
+  "results": {
+    "debiased": {
+      "static": {
+        "policy": "static",
+        "months": [
+          {
+            "month": "month_1",
+            "rho": 0.99,
+            "n_eval": 5000,
+            "accuracy": 0.9911999702453613,
+            "mean_confidence": 0.9942933320999146,
+            "rho_hat": 0.9894000291824341,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": false
+          },
+          {
+            "month": "month_2",
+            "rho": 0.8,
+            "n_eval": 5000,
+            "accuracy": 0.9894000291824341,
+            "mean_confidence": 0.9937168955802917,
+            "rho_hat": 0.7865999937057495,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": false
+          },
+          {
+            "month": "month_3",
+            "rho": 0.6,
+            "n_eval": 5000,
+            "accuracy": 0.9904000163078308,
+            "mean_confidence": 0.9939833283424377,
+            "rho_hat": 0.5893999934196472,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": false
+          },
+          {
+            "month": "month_4",
+            "rho": 0.4,
+            "n_eval": 5000,
+            "accuracy": 0.9891999959945679,
+            "mean_confidence": 0.9932678937911987,
+            "rho_hat": 0.397599995136261,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": false
+          },
+          {
+            "month": "month_5",
+            "rho": 0.2,
+            "n_eval": 5000,
+            "accuracy": 0.9904000163078308,
+            "mean_confidence": 0.9929638504981995,
+            "rho_hat": 0.20720000565052032,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": false
+          },
+          {
+            "month": "month_6",
+            "rho": 0.1,
+            "n_eval": 5000,
+            "accuracy": 0.9891999959945679,
+            "mean_confidence": 0.9929628968238831,
+            "rho_hat": 0.10939999669790268,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": false
+          }
+        ],
+        "report": {
+          "history": [
+            {
+              "month": "month_1",
+              "accuracy": 0.9911999702453613,
+              "status": "OK"
+            },
+            {
+              "month": "month_2",
+              "accuracy": 0.9894000291824341,
+              "status": "OK"
+            },
+            {
+              "month": "month_3",
+              "accuracy": 0.9904000163078308,
+              "status": "OK"
+            },
+            {
+              "month": "month_4",
+              "accuracy": 0.9891999959945679,
+              "status": "OK"
+            },
+            {
+              "month": "month_5",
+              "accuracy": 0.9904000163078308,
+              "status": "OK"
+            },
+            {
+              "month": "month_6",
+              "accuracy": 0.9891999959945679,
+              "status": "OK"
+            }
+          ],
+          "alerts": [],
+          "total_alerts": 0,
+          "critical_alerts": 0
+        }
+      },
+      "periodic_3m": {
+        "policy": "periodic_3m",
+        "months": [
+          {
+            "month": "month_1",
+            "rho": 0.99,
+            "n_eval": 5000,
+            "accuracy": 0.9911999702453613,
+            "mean_confidence": 0.9942933320999146,
+            "rho_hat": 0.9894000291824341,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": false
+          },
+          {
+            "month": "month_2",
+            "rho": 0.8,
+            "n_eval": 5000,
+            "accuracy": 0.9894000291824341,
+            "mean_confidence": 0.9937168955802917,
+            "rho_hat": 0.7865999937057495,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": false
+          },
+          {
+            "month": "month_3",
+            "rho": 0.6,
+            "n_eval": 5000,
+            "accuracy": 0.9904000163078308,
+            "mean_confidence": 0.9939833283424377,
+            "rho_hat": 0.5893999934196472,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": true
+          },
+          {
+            "month": "month_4",
+            "rho": 0.4,
+            "n_eval": 2483,
+            "accuracy": 0.9939589500427246,
+            "mean_confidence": 0.9958404898643494,
+            "rho_hat": 0.40475231409072876,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": false
+          },
+          {
+            "month": "month_5",
+            "rho": 0.2,
+            "n_eval": 2463,
+            "accuracy": 0.9914737939834595,
+            "mean_confidence": 0.9957962036132812,
+            "rho_hat": 0.22086885571479797,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": false
+          },
+          {
+            "month": "month_6",
+            "rho": 0.1,
+            "n_eval": 2548,
+            "accuracy": 0.9921507239341736,
+            "mean_confidence": 0.9949290156364441,
+            "rho_hat": 0.10047096014022827,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": false
+          }
+        ],
+        "report": {
+          "history": [
+            {
+              "month": "month_1",
+              "accuracy": 0.9911999702453613,
+              "status": "OK"
+            },
+            {
+              "month": "month_2",
+              "accuracy": 0.9894000291824341,
+              "status": "OK"
+            },
+            {
+              "month": "month_3",
+              "accuracy": 0.9904000163078308,
+              "status": "OK"
+            },
+            {
+              "month": "month_4",
+              "accuracy": 0.9939589500427246,
+              "status": "OK"
+            },
+            {
+              "month": "month_5",
+              "accuracy": 0.9914737939834595,
+              "status": "OK"
+            },
+            {
+              "month": "month_6",
+              "accuracy": 0.9921507239341736,
+              "status": "OK"
+            }
+          ],
+          "alerts": [],
+          "total_alerts": 0,
+          "critical_alerts": 0
+        }
+      },
+      "trigger_based": {
+        "policy": "trigger_based",
+        "months": [
+          {
+            "month": "month_1",
+            "rho": 0.99,
+            "n_eval": 5000,
+            "accuracy": 0.9911999702453613,
+            "mean_confidence": 0.9942933320999146,
+            "rho_hat": 0.9894000291824341,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": false
+          },
+          {
+            "month": "month_2",
+            "rho": 0.8,
+            "n_eval": 5000,
+            "accuracy": 0.9894000291824341,
+            "mean_confidence": 0.9937168955802917,
+            "rho_hat": 0.7865999937057495,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": false
+          },
+          {
+            "month": "month_3",
+            "rho": 0.6,
+            "n_eval": 5000,
+            "accuracy": 0.9904000163078308,
+            "mean_confidence": 0.9939833283424377,
+            "rho_hat": 0.5893999934196472,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": false
+          },
+          {
+            "month": "month_4",
+            "rho": 0.4,
+            "n_eval": 5000,
+            "accuracy": 0.9891999959945679,
+            "mean_confidence": 0.9932678937911987,
+            "rho_hat": 0.397599995136261,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": false
+          },
+          {
+            "month": "month_5",
+            "rho": 0.2,
+            "n_eval": 5000,
+            "accuracy": 0.9904000163078308,
+            "mean_confidence": 0.9929638504981995,
+            "rho_hat": 0.20720000565052032,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": false
+          },
+          {
+            "month": "month_6",
+            "rho": 0.1,
+            "n_eval": 5000,
+            "accuracy": 0.9891999959945679,
+            "mean_confidence": 0.9929628968238831,
+            "rho_hat": 0.10939999669790268,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": false
+          }
+        ],
+        "report": {
+          "history": [
+            {
+              "month": "month_1",
+              "accuracy": 0.9911999702453613,
+              "status": "OK"
+            },
+            {
+              "month": "month_2",
+              "accuracy": 0.9894000291824341,
+              "status": "OK"
+            },
+            {
+              "month": "month_3",
+              "accuracy": 0.9904000163078308,
+              "status": "OK"
+            },
+            {
+              "month": "month_4",
+              "accuracy": 0.9891999959945679,
+              "status": "OK"
+            },
+            {
+              "month": "month_5",
+              "accuracy": 0.9904000163078308,
+              "status": "OK"
+            },
+            {
+              "month": "month_6",
+              "accuracy": 0.9891999959945679,
+              "status": "OK"
+            }
+          ],
+          "alerts": [],
+          "total_alerts": 0,
+          "critical_alerts": 0
+        }
+      }
+    },
+    "baseline": {
+      "static": {
+        "policy": "static",
+        "months": [
+          {
+            "month": "month_1",
+            "rho": 0.99,
+            "n_eval": 5000,
+            "accuracy": 0.9945999979972839,
+            "mean_confidence": 0.9964143633842468,
+            "rho_hat": 0.9945999979972839,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": false
+          },
+          {
+            "month": "month_2",
+            "rho": 0.8,
+            "n_eval": 5000,
+            "accuracy": 0.9696000218391418,
+            "mean_confidence": 0.9837189316749573,
+            "rho_hat": 0.8154000043869019,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": false
+          },
+          {
+            "month": "month_3",
+            "rho": 0.6,
+            "n_eval": 5000,
+            "accuracy": 0.946399986743927,
+            "mean_confidence": 0.9709884524345398,
+            "rho_hat": 0.63919997215271,
+            "status": "WARNING",
+            "action": "prepare_retrain",
+            "retrained_after": false
+          },
+          {
+            "month": "month_4",
+            "rho": 0.4,
+            "n_eval": 5000,
+            "accuracy": 0.9225999712944031,
+            "mean_confidence": 0.9582996964454651,
+            "rho_hat": 0.4657999873161316,
+            "status": "WARNING",
+            "action": "prepare_retrain",
+            "retrained_after": false
+          },
+          {
+            "month": "month_5",
+            "rho": 0.2,
+            "n_eval": 5000,
+            "accuracy": 0.9043999910354614,
+            "mean_confidence": 0.9440032243728638,
+            "rho_hat": 0.295199990272522,
+            "status": "CRITICAL",
+            "action": "stop_and_retrain",
+            "retrained_after": false
+          },
+          {
+            "month": "month_6",
+            "rho": 0.1,
+            "n_eval": 5000,
+            "accuracy": 0.8870000243186951,
+            "mean_confidence": 0.9395216703414917,
+            "rho_hat": 0.21140000224113464,
+            "status": "CRITICAL",
+            "action": "stop_and_retrain",
+            "retrained_after": false
+          }
+        ],
+        "report": {
+          "history": [
+            {
+              "month": "month_1",
+              "accuracy": 0.9945999979972839,
+              "status": "OK"
+            },
+            {
+              "month": "month_2",
+              "accuracy": 0.9696000218391418,
+              "status": "OK"
+            },
+            {
+              "month": "month_3",
+              "accuracy": 0.946399986743927,
+              "status": "WARNING"
+            },
+            {
+              "month": "month_4",
+              "accuracy": 0.9225999712944031,
+              "status": "WARNING"
+            },
+            {
+              "month": "month_5",
+              "accuracy": 0.9043999910354614,
+              "status": "CRITICAL"
+            },
+            {
+              "month": "month_6",
+              "accuracy": 0.8870000243186951,
+              "status": "CRITICAL"
+            }
+          ],
+          "alerts": [
+            {
+              "month": "month_3",
+              "accuracy": 0.946399986743927,
+              "severity": "warning",
+              "action": "prepare_retrain"
+            },
+            {
+              "month": "month_4",
+              "accuracy": 0.9225999712944031,
+              "severity": "warning",
+              "action": "prepare_retrain"
+            },
+            {
+              "month": "month_5",
+              "accuracy": 0.9043999910354614,
+              "severity": "critical",
+              "action": "stop_and_retrain"
+            },
+            {
+              "month": "month_6",
+              "accuracy": 0.8870000243186951,
+              "severity": "critical",
+              "action": "stop_and_retrain"
+            }
+          ],
+          "total_alerts": 4,
+          "critical_alerts": 2
+        }
+      },
+      "periodic_3m": {
+        "policy": "periodic_3m",
+        "months": [
+          {
+            "month": "month_1",
+            "rho": 0.99,
+            "n_eval": 5000,
+            "accuracy": 0.9945999979972839,
+            "mean_confidence": 0.9964143633842468,
+            "rho_hat": 0.9945999979972839,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": false
+          },
+          {
+            "month": "month_2",
+            "rho": 0.8,
+            "n_eval": 5000,
+            "accuracy": 0.9696000218391418,
+            "mean_confidence": 0.9837189316749573,
+            "rho_hat": 0.8154000043869019,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": false
+          },
+          {
+            "month": "month_3",
+            "rho": 0.6,
+            "n_eval": 5000,
+            "accuracy": 0.946399986743927,
+            "mean_confidence": 0.9709884524345398,
+            "rho_hat": 0.63919997215271,
+            "status": "WARNING",
+            "action": "prepare_retrain",
+            "retrained_after": true
+          },
+          {
+            "month": "month_4",
+            "rho": 0.4,
+            "n_eval": 2483,
+            "accuracy": 0.985098659992218,
+            "mean_confidence": 0.9888994097709656,
+            "rho_hat": 0.41280707716941833,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": false
+          },
+          {
+            "month": "month_5",
+            "rho": 0.2,
+            "n_eval": 2463,
+            "accuracy": 0.9837596416473389,
+            "mean_confidence": 0.9886834025382996,
+            "rho_hat": 0.22898903489112854,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": false
+          },
+          {
+            "month": "month_6",
+            "rho": 0.1,
+            "n_eval": 2548,
+            "accuracy": 0.9772370457649231,
+            "mean_confidence": 0.9839710593223572,
+            "rho_hat": 0.11459968239068985,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": false
+          }
+        ],
+        "report": {
+          "history": [
+            {
+              "month": "month_1",
+              "accuracy": 0.9945999979972839,
+              "status": "OK"
+            },
+            {
+              "month": "month_2",
+              "accuracy": 0.9696000218391418,
+              "status": "OK"
+            },
+            {
+              "month": "month_3",
+              "accuracy": 0.946399986743927,
+              "status": "WARNING"
+            },
+            {
+              "month": "month_4",
+              "accuracy": 0.985098659992218,
+              "status": "OK"
+            },
+            {
+              "month": "month_5",
+              "accuracy": 0.9837596416473389,
+              "status": "OK"
+            },
+            {
+              "month": "month_6",
+              "accuracy": 0.9772370457649231,
+              "status": "OK"
+            }
+          ],
+          "alerts": [
+            {
+              "month": "month_3",
+              "accuracy": 0.946399986743927,
+              "severity": "warning",
+              "action": "prepare_retrain"
+            }
+          ],
+          "total_alerts": 1,
+          "critical_alerts": 0
+        }
+      },
+      "trigger_based": {
+        "policy": "trigger_based",
+        "months": [
+          {
+            "month": "month_1",
+            "rho": 0.99,
+            "n_eval": 5000,
+            "accuracy": 0.9945999979972839,
+            "mean_confidence": 0.9964143633842468,
+            "rho_hat": 0.9945999979972839,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": false
+          },
+          {
+            "month": "month_2",
+            "rho": 0.8,
+            "n_eval": 5000,
+            "accuracy": 0.9696000218391418,
+            "mean_confidence": 0.9837189316749573,
+            "rho_hat": 0.8154000043869019,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": false
+          },
+          {
+            "month": "month_3",
+            "rho": 0.6,
+            "n_eval": 5000,
+            "accuracy": 0.946399986743927,
+            "mean_confidence": 0.9709884524345398,
+            "rho_hat": 0.63919997215271,
+            "status": "WARNING",
+            "action": "prepare_retrain",
+            "retrained_after": true
+          },
+          {
+            "month": "month_4",
+            "rho": 0.4,
+            "n_eval": 2483,
+            "accuracy": 0.985098659992218,
+            "mean_confidence": 0.9888994097709656,
+            "rho_hat": 0.41280707716941833,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": false
+          },
+          {
+            "month": "month_5",
+            "rho": 0.2,
+            "n_eval": 2463,
+            "accuracy": 0.9837596416473389,
+            "mean_confidence": 0.9886834025382996,
+            "rho_hat": 0.22898903489112854,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": false
+          },
+          {
+            "month": "month_6",
+            "rho": 0.1,
+            "n_eval": 2548,
+            "accuracy": 0.9772370457649231,
+            "mean_confidence": 0.9839710593223572,
+            "rho_hat": 0.11459968239068985,
+            "status": "OK",
+            "action": "none",
+            "retrained_after": false
+          }
+        ],
+        "report": {
+          "history": [
+            {
+              "month": "month_1",
+              "accuracy": 0.9945999979972839,
+              "status": "OK"
+            },
+            {
+              "month": "month_2",
+              "accuracy": 0.9696000218391418,
+              "status": "OK"
+            },
+            {
+              "month": "month_3",
+              "accuracy": 0.946399986743927,
+              "status": "WARNING"
+            },
+            {
+              "month": "month_4",
+              "accuracy": 0.985098659992218,
+              "status": "OK"
+            },
+            {
+              "month": "month_5",
+              "accuracy": 0.9837596416473389,
+              "status": "OK"
+            },
+            {
+              "month": "month_6",
+              "accuracy": 0.9772370457649231,
+              "status": "OK"
+            }
+          ],
+          "alerts": [
+            {
+              "month": "month_3",
+              "accuracy": 0.946399986743927,
+              "severity": "warning",
+              "action": "prepare_retrain"
+            }
+          ],
+          "total_alerts": 1,
+          "critical_alerts": 0
+        }
+      }
+    }
+  }
+}

@@ -930,5 +930,55 @@
         }
       }
     }
+  },
+  {
+    "timestamp": "2026-11-28T21:19:35",
+    "stage": "deployment_monitoring",
+    "type": "deployment_simulated",
+    "content": {
+      "debiased": {
+        "static_accuracy_per_month": [
+          0.9912,
+          0.9894,
+          0.9904,
+          0.9892,
+          0.9904,
+          0.9892
+        ],
+        "static_alerts": 0
+      },
+      "baseline": {
+        "static_accuracy_per_month": [
+          0.9946,
+          0.9696,
+          0.9464,
+          0.9226,
+          0.9044,
+          0.887
+        ],
+        "static_alerts": 4
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-28T21:19:35",
+    "stage": "deployment_monitoring",
+    "type": "retraining_strategy_selected",
+    "content": {
+      "strategy": "trigger_based",
+      "details": "see docs/retraining_strategy.md and docs/deployment_table2.md",
+      "retrainings": {
+        "debiased": {
+          "static": 0,
+          "periodic_3m": 1,
+          "trigger_based": 0
+        },
+        "baseline": {
+          "static": 0,
+          "periodic_3m": 1,
+          "trigger_based": 1
+        }
+      }
+    }
   }
 ]
