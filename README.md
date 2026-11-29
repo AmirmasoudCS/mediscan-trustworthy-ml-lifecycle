@@ -31,7 +31,7 @@ The complete write-up is in **[`docs/project_report.md`](docs/project_report.md)
 
 <div align="center">
 
-<img src="reports/figures/11_shortcut_strength.png" width="520" alt="Shortcut strength per digit"><br>
+<img src="reports/figures/11_shortcut_strength.png" width="90%" alt="Shortcut strength per digit"><br>
 <sub><b>Figure 1.</b> P(red | digit) in the training set (rho = 0.99): each digit is tied to
 one ink color, which is the shortcut a model can exploit.</sub>
 
@@ -53,7 +53,7 @@ predictions that stay unchanged when red and green are swapped) at rho = 0.99.</
 
 <div align="center">
 
-<img src="reports/figures/model_comparison.png" width="560" alt="Model comparison"><br>
+<img src="reports/figures/model_comparison.png" width="90%" alt="Model comparison"><br>
 <sub><b>Figure 2.</b> Test accuracy on the in-distribution set and the two OOD sets
 (y-axis starts at 80%).</sub>
 
@@ -61,7 +61,7 @@ predictions that stay unchanged when red and green are swapped) at rho = 0.99.</
 
 <div align="center">
 
-<img src="reports/figures/val_ood_stress.png" width="520" alt="OOD stress test"><br>
+<img src="reports/figures/val_ood_stress.png" width="90%" alt="OOD stress test"><br>
 <sub><b>Figure 3.</b> Independent OOD stress test: accuracy as the test-set rho goes from
 0.99 to 0.1. The debiased model stays flat; the baseline declines.</sub>
 
@@ -88,7 +88,7 @@ because its fairness gap is 12.4%.</sub>
 
 <div align="center">
 
-<img src="reports/figures/deploy_accuracy.png" width="760" alt="Deployment simulation"><br>
+<img src="reports/figures/deploy_accuracy.png" width="90%" alt="Deployment simulation"><br>
 <sub><b>Figure 4.</b> Six-month deployment simulation for both models under static, periodic
 and trigger-based retraining. Dotted vertical lines mark retraining points.</sub>
 
