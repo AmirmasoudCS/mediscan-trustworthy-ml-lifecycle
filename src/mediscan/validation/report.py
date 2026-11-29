@@ -8,7 +8,7 @@ CRITERIA = [
     {"key": "ood2_acc", "label": "OOD-2 Accuracy", "op": ">=", "threshold": 0.70,
      "key_metric": True, "kind": "pct"},
     {"key": "fairness_gap", "label": "Fairness Gap", "op": "<=", "threshold": 0.05,
-     "key_metric": False, "kind": "pct"},
+     "key_metric": True, "kind": "pct"},
     {"key": "ece", "label": "ECE", "op": "<=", "threshold": 0.05,
      "key_metric": False, "kind": "ece"},
     {"key": "robustness", "label": "Robustness (Gaussian noise)", "op": ">=",
@@ -50,7 +50,8 @@ def decide(rows):
     """Apply the decision rule.
 
     APPROVED: every criterion is met. REJECTED: a key criterion (ID, OOD-1, OOD-2
-    accuracy) is not met. CONDITIONALLY APPROVED: only secondary criteria are not met.
+    accuracy, or the fairness gap) is not met. CONDITIONALLY APPROVED: only secondary
+    criteria (ECE, robustness, faithfulness) are not met.
     """
     failed = [r for r in rows if not r["passed"]]
     if not failed:
@@ -67,7 +68,7 @@ def comments_for(decision, failed):
         return ("All criteria are met. Implement drift monitoring before deployment "
                 "(see the deployment stage).")
     if decision == "CONDITIONALLY APPROVED":
-        return (f"Key accuracy criteria are met, but these are not: {names}. Deploy only "
+        return (f"Key criteria (accuracy and fairness) are met, but these are not: {names}. Deploy only "
                 "with drift monitoring in place and a plan to address them.")
     return (f"Key criteria not met: {names}. The model must not be deployed in its "
             "current form (the project is stopped if OOD accuracy is below 70%).")
