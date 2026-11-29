@@ -1,6 +1,6 @@
 # MediScan: Trustworthy Machine Learning Across the Full Lifecycle
 
-**Project report.** Team: [team members] | Validator: [validator name] | Date: [date]
+**Project report.** Team: Amirmasoud Mohammadian | Validator: Amirmasoud Mohammadian 
 
 This document describes every stage of the project in detail: problem specification,
 data understanding, data preparation, modeling, independent validation, and deployment

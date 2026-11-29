@@ -146,12 +146,122 @@ Optional ablation models: `python scripts/04_train.py --preset ablations`.
 ## Project structure
 
 ```
-src/mediscan/       data, eda, pipeline, models, training, evaluation, validation, monitoring
-scripts/            numbered stage scripts 01-07
-docs/               specification, datasheet, model card, validation forms, tables, report
-reports/figures/    generated figures
-artifacts/          model weights, FactFlow log, JSON reports
+📁
+├── 📁 artifacts
+│   ├── 🧩 calibration.json
+│   ├── 🧩 data_versions.json
+│   ├── 🧩 factflow.json
+│   ├── 📄 model_baseline.pth
+│   ├── 🧩 model_comparison.json
+│   ├── 📄 model_debiased.pth
+│   ├── 🧩 monitoring_report.json
+│   ├── 🧩 train_baseline.json
+│   ├── 🧩 train_debiased.json
+│   └── 🧩 validation_results.json
+├── 📁 data
+│   ├── 📁 prepared
+│   │   ├── 📄 colored_mnist_v1.0.pt
+│   │   ├── 📄 colored_mnist_v1.1.pt
+│   │   └── 📄 colored_mnist_v1.2.pt
+│   ├── 📄 prepared.dvc
+│   └── 📄 processed.dvc
+├── 📁 docs
+│   ├── 📘 data_versioning.md
+│   ├── 📘 data_versions.md
+│   ├── 📘 datasheet.md
+│   ├── 📘 deployment_table2.md
+│   ├── 📘 model_card.md
+│   ├── 📘 problem_spec.md
+│   ├── 📘 project_report.md
+│   ├── 📘 rerun_rho0.99.md
+│   ├── 📘 results_table1.md
+│   ├── 📘 retraining_strategy.md
+│   ├── 📘 validation_baseline.md
+│   └── 📘 validation_debiased.md
+├── 📁 reports
+│   └── 📁 figures
+│       ├── 🖼️ 01_class_distribution.png
+│       ├── 🖼️ 02_color_distribution.png
+│       ├── 🖼️ 03_color_shape_matrix.png
+│       ├── 🖼️ 04_sample_images.png
+│       ├── 🖼️ 05_brightness_distribution.png
+│       ├── 🖼️ 06_digit_size_distribution.png
+│       ├── 🖼️ 07_aspect_ratio_distribution.png
+│       ├── 🖼️ 08_off_diagonal_analysis.png
+│       ├── 🖼️ 09_rho_across_sets.png
+│       ├── 🖼️ 10_drift_stream.png
+│       ├── 🖼️ 11_shortcut_strength.png
+│       ├── 🖼️ 12_class_balance_across_splits.png
+│       ├── 🖼️ deploy_accuracy.png
+│       ├── 🖼️ deploy_label_free_signals.png
+│       ├── 🖼️ model_comparison.png
+│       ├── 🖼️ prep_augmentation_examples.png
+│       ├── 🖼️ prep_rho_by_version.png
+│       ├── 🖼️ prep_sample_weights.png
+│       ├── 🖼️ training_curves.png
+│       ├── 🖼️ val_calibration.png
+│       ├── 🖼️ val_noise_sweep.png
+│       ├── 🖼️ val_ood_stress.png
+│       └── 🖼️ val_saliency.png
+├── 📁 scripts
+│   ├── 🐍 01_build_datasets.py
+│   ├── 🐍 02_eda.py
+│   ├── 🐍 03_prepare_data.py
+│   ├── 🐍 04_train.py
+│   ├── 🐍 05_evaluate_models.py
+│   ├── 🐍 06_validate_models.py
+│   ├── 🐍 07_deploy_and_monitor.py
+│   └── 🐍 reset_prepared.py
+├── 📁 src
+│   └── 📁 mediscan
+│       ├── 📁 data
+│       │   ├── 🐍 __init__.py
+│       │   ├── 🐍 colored_mnist.py
+│       │   └── 🐍 io.py
+│       ├── 📁 eda
+│       │   ├── 🐍 __init__.py
+│       │   └── 🐍 plots.py
+│       ├── 📁 evaluation
+│       │   ├── 🐍 __init__.py
+│       │   ├── 🐍 metrics.py
+│       │   └── 🐍 plots.py
+│       ├── 📁 models
+│       │   ├── 🐍 __init__.py
+│       │   ├── 🐍 cnn.py
+│       │   └── 🐍 group_dro.py
+│       ├── 📁 monitoring
+│       │   ├── 🐍 __init__.py
+│       │   ├── 🐍 monitor.py
+│       │   ├── 🐍 plots.py
+│       │   ├── 🐍 retraining.py
+│       │   └── 🐍 simulator.py
+│       ├── 📁 pipeline
+│       │   ├── 🐍 __init__.py
+│       │   ├── 🐍 augmentations.py
+│       │   ├── 🐍 data_dict.py
+│       │   ├── 🐍 pipeline.py
+│       │   ├── 🐍 report.py
+│       │   └── 🐍 steps.py
+│       ├── 📁 training
+│       │   ├── 🐍 __init__.py
+│       │   ├── 🐍 configs.py
+│       │   └── 🐍 trainer.py
+│       ├── 📁 utils
+│       │   ├── 🐍 __init__.py
+│       │   └── 🐍 factflow.py
+│       ├── 📁 validation
+│       │   ├── 🐍 __init__.py
+│       │   ├── 🐍 checks.py
+│       │   ├── 🐍 plots.py
+│       │   └── 🐍 report.py
+│       ├── 🐍 __init__.py
+│       └── 🐍 config.py
+├── ⚖️ LICENSE
+├── ⚙️ pyproject.toml
+├── 📘 README.md
+└── 📝 requirements.txt
 ```
+> Generated using [Tree Printer](https://github.com/AmirmasoudCS/Tree-Printer.git)
 
 ## Limitations
 
