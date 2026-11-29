@@ -23,8 +23,9 @@ def plot_model_comparison(rows):
         ax.bar_label(bars, fmt="%.1f", fontsize=7, padding=2)
     ax.set_xticks(x)
     ax.set_xticklabels([r["display"] for r in rows], rotation=20, ha="right")
-    ax.set(title="Test accuracy by model", ylabel="Accuracy (%)", ylim=(0, 112))
-    ax.legend(loc="lower right")
+    ax.set(title="Test accuracy by model (y-axis starts at 80%)", ylabel="Accuracy (%)",
+           ylim=(80, 108))
+    ax.legend(loc="upper center", ncol=3, fontsize=8)
     return save_figure(fig, "model_comparison.png")
 
 
