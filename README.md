@@ -6,6 +6,8 @@
 
 </div>
 
+<div align="center"> <img src="reports/figures/banner.png" width="100%" alt="MediScan banner: the same handwritten digits in swapped ink color, with the predictions of the baseline (A) and debiased (B) models"> </div> <div align="center">
+
 MediScan is a fictional startup that reads handwritten patient file numbers from scanned
 documents. In its historical data, ink color (red = critical, green = stable) correlates
 with the digit group, so a model can learn the color instead of the shape and fail in

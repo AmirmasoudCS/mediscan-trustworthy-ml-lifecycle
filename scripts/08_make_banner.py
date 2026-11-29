@@ -14,7 +14,7 @@ from mediscan.pipeline.augmentations import make_generator, recolor, to_gray
 from mediscan.training.trainer import get_device, load_model, predict_logits
 
 BANNER_SEED = 7
-N_DIGITS = 6
+N_DIGITS = 10
 
 
 def pick_examples(order, masks, labels, n):
@@ -56,6 +56,7 @@ def main():
 
     order = torch.randperm(len(y), generator=make_generator(BANNER_SEED))
     chosen = pick_examples(order, masks, y, N_DIGITS)
+    chosen.sort(key=lambda i: int(y[i]))
     items = [{
         "original": ds.images[i].permute(1, 2, 0).numpy(),
         "swapped": swapped[i].permute(1, 2, 0).numpy(),
