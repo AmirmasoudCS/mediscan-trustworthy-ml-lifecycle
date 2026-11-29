@@ -1,7 +1,7 @@
 ## Model Validation Decision
 
 **Model:** MediScanCNN-Baseline v1.0
-**Validator:** [validator name]
+**Validator:** Amirmasoud
 **Date:** 2026-11-28
 
 ### Results Summary
