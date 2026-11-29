@@ -133,7 +133,7 @@ Twelve figures were produced by `scripts/02_eda.py`.
 
 <div align="center">
 
-<img src="../reports/figures/01_class_distribution.png" width="520" alt="Class distribution"><br>
+<img src="../reports/figures/01_class_distribution.png" width="90%" alt="Class distribution"><br>
 <sub><b>Figure 1.</b> Samples per digit in the training set, with the class mean as a
 dashed line. Classes are reasonably balanced (smallest class about 80% of the largest).</sub>
 
@@ -141,14 +141,14 @@ dashed line. Classes are reasonably balanced (smallest class about 80% of the la
 
 <div align="center">
 
-<img src="../reports/figures/02_color_distribution.png" width="300" alt="Color distribution"><br>
+<img src="../reports/figures/02_color_distribution.png" width="90%" alt="Color distribution"><br>
 <sub><b>Figure 2.</b> Number of red and green samples; the two inks are close to balanced.</sub>
 
 </div>
 
 <div align="center">
 
-<img src="../reports/figures/03_color_shape_matrix.png" width="640" alt="Color-shape matrix"><br>
+<img src="../reports/figures/03_color_shape_matrix.png" width="90%" alt="Color-shape matrix"><br>
 <sub><b>Figure 3.</b> Counts of every (color, digit) combination in the training set. The
 two diagonal blocks (red for 0-4, green for 5-9) dominate; the off-diagonal cells hold
 about 1% of the data.</sub>
@@ -157,14 +157,14 @@ about 1% of the data.</sub>
 
 <div align="center">
 
-<img src="../reports/figures/04_sample_images.png" width="720" alt="Sample images"><br>
+<img src="../reports/figures/04_sample_images.png" width="90%" alt="Sample images"><br>
 <sub><b>Figure 4.</b> One example per color and digit.</sub>
 
 </div>
 
 <div align="center">
 
-<img src="../reports/figures/05_brightness_distribution.png" width="520" alt="Brightness"><br>
+<img src="../reports/figures/05_brightness_distribution.png" width="90%" alt="Brightness"><br>
 <sub><b>Figure 5.</b> Intensity of non-zero pixels on a logarithmic axis; most ink pixels
 are saturated, with a long tail of anti-aliased edge pixels.</sub>
 
@@ -172,7 +172,7 @@ are saturated, with a long tail of anti-aliased edge pixels.</sub>
 
 <div align="center">
 
-<img src="../reports/figures/06_digit_size_distribution.png" width="760" alt="Digit size"><br>
+<img src="../reports/figures/06_digit_size_distribution.png" width="90%" alt="Digit size"><br>
 <sub><b>Figure 6.</b> Digit size (active pixels) by ink color (left) and by digit (right).
 The red group contains the thin digit 1, which moves its size distribution toward
 smaller values; size is therefore partly confounded with color through class composition.</sub>
@@ -181,14 +181,14 @@ smaller values; size is therefore partly confounded with color through class com
 
 <div align="center">
 
-<img src="../reports/figures/07_aspect_ratio_distribution.png" width="760" alt="Aspect ratio"><br>
+<img src="../reports/figures/07_aspect_ratio_distribution.png" width="90%" alt="Aspect ratio"><br>
 <sub><b>Figure 7.</b> Bounding-box aspect ratio by ink color (left) and by digit (right).</sub>
 
 </div>
 
 <div align="center">
 
-<img src="../reports/figures/08_off_diagonal_analysis.png" width="760" alt="Off-diagonal analysis"><br>
+<img src="../reports/figures/08_off_diagonal_analysis.png" width="90%" alt="Off-diagonal analysis"><br>
 <sub><b>Figure 8.</b> Off-diagonal samples (color does not match the digit group): count
 per digit and one labelled example per digit.</sub>
 
@@ -196,7 +196,7 @@ per digit and one labelled example per digit.</sub>
 
 <div align="center">
 
-<img src="../reports/figures/09_rho_across_sets.png" width="520" alt="Rho across sets"><br>
+<img src="../reports/figures/09_rho_across_sets.png" width="90%" alt="Rho across sets"><br>
 <sub><b>Figure 9.</b> Measured color-label correlation of each dataset against its target
 (black markers).</sub>
 
@@ -204,7 +204,7 @@ per digit and one labelled example per digit.</sub>
 
 <div align="center">
 
-<img src="../reports/figures/10_drift_stream.png" width="520" alt="Drift stream"><br>
+<img src="../reports/figures/10_drift_stream.png" width="90%" alt="Drift stream"><br>
 <sub><b>Figure 10.</b> Scheduled and measured rho over the six months of the deployment
 stream; the lower region marks a reversed correlation.</sub>
 
@@ -212,7 +212,7 @@ stream; the lower region marks a reversed correlation.</sub>
 
 <div align="center">
 
-<img src="../reports/figures/11_shortcut_strength.png" width="520" alt="Shortcut strength"><br>
+<img src="../reports/figures/11_shortcut_strength.png" width="90%" alt="Shortcut strength"><br>
 <sub><b>Figure 11.</b> P(red | digit) in the training set: every digit is strongly tied
 to one color, which is the shortcut the model can exploit.</sub>
 
@@ -220,7 +220,7 @@ to one color, which is the shortcut the model can exploit.</sub>
 
 <div align="center">
 
-<img src="../reports/figures/12_class_balance_across_splits.png" width="560" alt="Class balance across splits"><br>
+<img src="../reports/figures/12_class_balance_across_splits.png" width="90%" alt="Class balance across splits"><br>
 <sub><b>Figure 12.</b> Class proportions in train, validation and ID test sets, to check
 that the splits are consistent.</sub>
 
@@ -292,21 +292,21 @@ and the generated table in [`data_versions.md`](data_versions.md)):
 
 <div align="center">
 
-<img src="../reports/figures/prep_rho_by_version.png" width="520" alt="Rho by version"><br>
+<img src="../reports/figures/prep_rho_by_version.png" width="90%" alt="Rho by version"><br>
 <sub><b>Figure 13.</b> Raw and effective (weighted) rho of the training set per data version.</sub>
 
 </div>
 
 <div align="center">
 
-<img src="../reports/figures/prep_augmentation_examples.png" width="640" alt="Augmentation examples"><br>
+<img src="../reports/figures/prep_augmentation_examples.png" width="90%" alt="Augmentation examples"><br>
 <sub><b>Figure 14.</b> Original training images (top) and their unbiased augmented copies (bottom).</sub>
 
 </div>
 
 <div align="center">
 
-<img src="../reports/figures/prep_sample_weights.png" width="640" alt="Sample weights"><br>
+<img src="../reports/figures/prep_sample_weights.png" width="90%" alt="Sample weights"><br>
 <sub><b>Figure 15.</b> Mean sample weight in each (color, digit) cell; the rare off-diagonal
 cells receive the largest weights.</sub>
 
@@ -371,7 +371,7 @@ decay 1e-4, batch size 128, 10 epochs, seed 42.</sub>
 
 <div align="center">
 
-<img src="../reports/figures/model_comparison.png" width="560" alt="Model comparison"><br>
+<img src="../reports/figures/model_comparison.png" width="90%" alt="Model comparison"><br>
 <sub><b>Figure 16.</b> Test accuracy of both models on the ID and the two OOD sets (the
 y-axis starts at 80%).</sub>
 
@@ -379,7 +379,7 @@ y-axis starts at 80%).</sub>
 
 <div align="center">
 
-<img src="../reports/figures/training_curves.png" width="560" alt="Training curves"><br>
+<img src="../reports/figures/training_curves.png" width="90%" alt="Training curves"><br>
 <sub><b>Figure 17.</b> Validation average and worst-group accuracy per epoch.</sub>
 
 </div>
@@ -467,7 +467,7 @@ cells where color and digit group disagree (gap 12.4% versus 0.5% for B).</sub>
 
 <div align="center">
 
-<img src="../reports/figures/val_ood_stress.png" width="520" alt="OOD stress test"><br>
+<img src="../reports/figures/val_ood_stress.png" width="90%" alt="OOD stress test"><br>
 <sub><b>Figure 18.</b> Accuracy as the test-set rho goes from 0.99 to 0.1. B stays flat;
 A declines steadily.</sub>
 
@@ -475,7 +475,7 @@ A declines steadily.</sub>
 
 <div align="center">
 
-<img src="../reports/figures/val_noise_sweep.png" width="520" alt="Noise sweep"><br>
+<img src="../reports/figures/val_noise_sweep.png" width="90%" alt="Noise sweep"><br>
 <sub><b>Figure 19.</b> Accuracy under increasing Gaussian noise (rho = 0.5 set). Both models
 collapse beyond sigma = 0.1.</sub>
 
@@ -483,14 +483,14 @@ collapse beyond sigma = 0.1.</sub>
 
 <div align="center">
 
-<img src="../reports/figures/val_calibration.png" width="700" alt="Calibration"><br>
+<img src="../reports/figures/val_calibration.png" width="90%" alt="Calibration"><br>
 <sub><b>Figure 20.</b> Reliability diagrams on the ID test set before and after temperature scaling.</sub>
 
 </div>
 
 <div align="center">
 
-<img src="../reports/figures/val_saliency.png" width="760" alt="Attribution maps"><br>
+<img src="../reports/figures/val_saliency.png" width="90%" alt="Attribution maps"><br>
 <sub><b>Figure 21.</b> Gradient x input attribution maps. They highlight the strokes for both
 models and cannot show color reliance (the input is zero on the background), so the
 color-flip test below is the evidence for bias removal, not these maps.</sub>
@@ -571,7 +571,7 @@ Both models were run over the six-month stream (rho drifting from 0.99 to 0.1).
 
 <div align="center">
 
-<img src="../reports/figures/deploy_label_free_signals.png" width="700" alt="Label-free signals"><br>
+<img src="../reports/figures/deploy_label_free_signals.png" width="90%" alt="Label-free signals"><br>
 <sub><b>Figure 22.</b> Estimated color-label correlation (left) and mean confidence (right)
 over the stream, without using labels.</sub>
 
@@ -602,7 +602,7 @@ used for it.
 
 <div align="center">
 
-<img src="../reports/figures/deploy_accuracy.png" width="820" alt="Deployment accuracy"><br>
+<img src="../reports/figures/deploy_accuracy.png" width="90%" alt="Deployment accuracy"><br>
 <sub><b>Figure 23.</b> Accuracy over six months for each model and policy; dotted vertical
 lines mark retraining points. For A the periodic and trigger-based policies both retrain
 after month 3, so their curves overlap.</sub>
